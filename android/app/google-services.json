@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "215544103102",
+    "project_id": "growth-sprout-e-learning-app",
+    "storage_bucket": "growth-sprout-e-learning-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215544103102:android:319f08e387aa4594015eef",
+        "android_client_info": {
+          "package_name": "com.example.growth_sprout_e_learning_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "215544103102-831jer20mrtrqg61s0eiff8cucljcf7p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.growth_sprout_e_learning_app",
+            "certificate_hash": "111c83af4e2f7d6023505b6b8e7957d774d2ecc9"
+          }
+        },
+        {
+          "client_id": "215544103102-p17u0clmog2skqe3fkuekpihm5bf2qdv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTE6BOKW1cp4friCOE2uYxenJmPLpZHQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "215544103102-8gi5shj3clg59c8lo0d4dru24rst3sab.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "215544103102-3omj79j74k3v62j6q2hfso7cnt211ccc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.growthSproutELearningApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
